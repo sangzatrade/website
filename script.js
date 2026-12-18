@@ -24,7 +24,6 @@ navigation.querySelectorAll("a").forEach((link) => {
   });
 });
 
-document.getElementById("year").textContent = new Date().getFullYear();
 
 const emailDisplay = document.getElementById("contact-email");
 const phoneDisplay = document.getElementById("contact-phone");
